@@ -20,7 +20,7 @@ Connect Vispek spectrometers to Android and iOS apps over Bluetooth Low Energy (
 
 2. Run the demo on a physical device.
    - On **Android**, open `android_SDK/VispekSDKDemo` in Android Studio. Use JDK 17 and Android SDK 34.
-   - On **iOS**, open `ios_SDK/SDKDemo/SDKDemo.xcodeproj` in Xcode. Select a signing team and a physical device.
+   - On **iOS**, open `ios_SDK/SDKDemo/SDKDemo.xcodeproj` in Xcode. Choose a deployment target supported by your Xcode version. Select a signing team and a physical device. [iOS demo setup](ios_SDK/README.md#run-the-demo)
 3. Turn on the spectrometer and enable Bluetooth on the mobile device. Tap **Connect device**, grant the requested permissions, and select the spectrometer.
 4. Wait for the demo to read the device information. Tap **Full spectrum scan** or **Scan without UV**. The demo displays the samples and wavelengths after a successful scan.
 
