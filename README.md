@@ -36,6 +36,8 @@ A successful scan returns two comma-separated strings. `spectrumData` contains 4
 
 For computers, gateways, and embedded hosts that support the BLE Central role, use the device protocol. [Device protocol and Python example](Device_Protocol_Docs/Device_Protocol_Integration_Guide_EN.md)
 
+To build spectrometer control software with an AI coding agent, ask the agent to read `Device_Protocol_Docs/Device_Protocol_Integration_Guide_EN.md` directly. [Raw Markdown](https://raw.githubusercontent.com/vispek/sdk/master/Device_Protocol_Docs/Device_Protocol_Integration_Guide_EN.md)
+
 ## Report an issue
 
 Include the device model, firmware version, mobile OS version, SDK version or commit SHA, steps to reproduce, and error message. [Open a GitHub issue](https://github.com/vispek/sdk/issues)
