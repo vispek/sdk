@@ -28,15 +28,15 @@ Connect Vispek spectrometers to Android and iOS apps over Bluetooth Low Energy (
 
 The Android demo sets its minimum OS to Android 6.0 (API 23). The iOS demo has a deployment target of iOS 12.0.
 
-Use a device model with a wavelength profile. The firmware must support the selected scan mode. [Product models and wavelength profiles](Device_Protocol_Docs/Device_Protocol_Integration_Guide_EN.md#product-models-with-wavelength-profiles)
+Use a device model with a wavelength profile. The firmware must support the selected scan mode. [Product models and wavelength profiles](Device_Protocol_Docs/Device_Protocol_Integration_Guide.md#product-models-with-wavelength-profiles)
 
 A successful scan returns two comma-separated strings. `spectrumData` contains 44 samples. `wavelengths` contains 44 wavelengths in nanometers (nm). Pair the values by position in CH01–CH44 order.
 
 ## Direct BLE integration
 
-For computers, gateways, and embedded hosts that support the BLE Central role, use the device protocol. [Device protocol and Python example](Device_Protocol_Docs/Device_Protocol_Integration_Guide_EN.md)
+For computers, gateways, and embedded hosts that support the BLE Central role, use the device protocol. [Device protocol and Python example](Device_Protocol_Docs/Device_Protocol_Integration_Guide.md)
 
-To build spectrometer control software with an AI coding agent, ask the agent to read `Device_Protocol_Docs/Device_Protocol_Integration_Guide_EN.md` directly. [Raw Markdown](https://raw.githubusercontent.com/vispek/sdk/master/Device_Protocol_Docs/Device_Protocol_Integration_Guide_EN.md)
+To build spectrometer control software with an AI coding agent, ask the agent to read `Device_Protocol_Docs/Device_Protocol_Integration_Guide.md` directly. [Raw Markdown](https://raw.githubusercontent.com/vispek/sdk/master/Device_Protocol_Docs/Device_Protocol_Integration_Guide.md)
 
 ## Report an issue
 

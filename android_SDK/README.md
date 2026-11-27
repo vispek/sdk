@@ -210,6 +210,6 @@ Available operations include `readBattery`, `readSerialNumber`, `readHardwareVer
 
 Use `captureSpectrum` for a full spectrum scan. Use `captureSpectrumWithoutUV` to request a scan with ultraviolet illumination disabled. Both modes require compatible device firmware.
 
-The SDK selects wavelengths using the product model reported by the device. Both modes return 44 samples and 44 wavelengths in CH01–CH44 order. `spectrumData` and `wavelengths` are comma-separated strings paired by position. Wavelengths are in nm. A scan without UV keeps all samples reported by the device. See the [device integration guide](../Device_Protocol_Docs/Device_Protocol_Integration_Guide_EN.md).
+The SDK selects wavelengths using the product model reported by the device. Both modes return 44 samples and 44 wavelengths in CH01–CH44 order. `spectrumData` and `wavelengths` are comma-separated strings paired by position. Wavelengths are in nm. A scan without UV keeps all samples reported by the device. See the [device integration guide](../Device_Protocol_Docs/Device_Protocol_Integration_Guide.md).
 
 If the device rejects a capture, the SDK reports `DEVICE_REJECTED` and keeps the Bluetooth connection open. You can retry the capture.
